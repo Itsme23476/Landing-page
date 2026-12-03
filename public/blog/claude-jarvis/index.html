@@ -84,7 +84,7 @@
       <li>Or run <code>/voice tap</code> to tap once to start and tap again to send.</li>
     </ol>
     <p>The docs say transcription is tuned for coding vocabulary and does not count toward your usage limits.</p>
-    <p>It needs a Claude.ai account login, so it is not available when Claude Code is set up with an API key or a cloud provider. Audio is sent to Anthropic's servers for transcription, not processed on your machine. It needs a local microphone, so it does not work over SSH. And it is input only. Claude Code still answers in text, and it only hears you while that terminal is in front of you.</p>
+    <p>It needs a Claude.ai account login, so it is not available when Claude Code is set up with an API key or a cloud provider. Audio is sent to Anthropic's servers for transcription, not processed on your machine. It needs a local microphone, so it does not work over SSH. And it is input only. Claude Code still answers in text, and it only hears you while that terminal is in front of you. Our guide on <a href="/blog/claude-code-voice/">how to use Claude Code with voice</a> has the full setup and the fixes for common errors.</p>
 
     <h2>Option 4: An open source JARVIS on top of Claude Code</h2>
     <p>The gap in option 3, a voice that answers and works from anywhere, is what the community builds fill. One example is <a href="https://github.com/ethanplusai/jarvis" target="_blank" rel="noopener">JARVIS by ethanplusai</a>, which its README describes as a voice for Claude Code. You talk through a design with it one question at a time, it writes the design down as a file in your project, then it starts a Claude Code session to build it. It also watches your other Claude Code sessions and tells you out loud when one is waiting on you.</p>
