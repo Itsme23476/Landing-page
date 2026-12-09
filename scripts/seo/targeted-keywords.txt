@@ -37,3 +37,4 @@ ai agent for your computer
 voice coding
 voice typing windows 11
 wispr flow alternative
+dragon naturallyspeaking alternative
