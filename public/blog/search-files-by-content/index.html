@@ -5,10 +5,10 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q3FPWKEZQ2"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q3FPWKEZQ2');</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>How to Search Files by Content on Windows and Mac | Filect</title>
-  <meta name="description" content="Search for files by what's inside them, not just the filename. Covers built-in content search, third-party tools, and AI semantic search on Windows and Mac." />
-  <meta property="og:title" content="How to Search Files by Content on Windows and Mac" />
-  <meta property="og:description" content="Stop searching by filename. Search by what the file actually says." />
+  <title>How to Search File Contents on Windows and Mac: 8 Ways | Filect</title>
+  <meta name="description" content="Search inside files, not just names: exact steps for File Explorer&#x27;s content: search and indexing, Finder and Spotlight, command line options and tools." />
+  <meta property="og:title" content="How to Search File Contents on Windows and Mac: 8 Ways" />
+  <meta property="og:description" content="Search inside files, not just names: exact steps for File Explorer&#x27;s content: search and indexing, Finder and Spotlight, command line options and tools." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://filect.io/blog/search-files-by-content/" />
   <link rel="canonical" href="https://filect.io/blog/search-files-by-content/" />
@@ -17,14 +17,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--bg:#08080e;--surface:#111118;--border:rgba(255,255,255,0.07);--text:#e2e8f0;--muted:#8888a0;--white:#fff;--purple:#b066ff;--purple-dark:#7c3aed;--font:'Inter',system-ui,sans-serif}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:18px;line-height:1.85;-webkit-font-smoothing:antialiased}.site-header{border-bottom:1px solid var(--border);padding:18px 0}.site-header .inner{max-width:860px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--white);font-weight:700;font-size:1rem}.header-nav{display:flex;gap:24px;align-items:center}.header-nav a{color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .15s}.header-nav a:hover{color:var(--white)}.btn-download{background:linear-gradient(135deg,var(--purple),var(--purple-dark));color:var(--white)!important;padding:8px 18px;border-radius:6px;font-weight:600;font-size:.85rem!important}.article-wrap{max-width:720px;margin:0 auto;padding:60px 24px 100px}.back-link{display:inline-block;color:var(--purple);text-decoration:none;font-size:.875rem;margin-bottom:36px}.category-badge{display:inline-block;background:rgba(176,102,255,.12);color:var(--purple);font-size:.75rem;font-weight:600;padding:4px 12px;border-radius:20px;margin-bottom:16px}h1{color:var(--white);font-size:clamp(1.9rem,4vw,2.6rem);font-weight:800;line-height:1.2;letter-spacing:-.03em;margin-bottom:18px}.meta{display:flex;gap:12px;color:var(--muted);font-size:.85rem;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border)}p{margin-bottom:1.4em}h2{color:var(--white);font-size:1.55rem;font-weight:700;letter-spacing:-.02em;margin-top:56px;margin-bottom:16px;scroll-margin-top:80px}h3{color:var(--white);font-size:1.15rem;font-weight:600;margin-top:32px;margin-bottom:10px}strong{color:var(--white);font-weight:600}a{color:var(--purple);text-decoration:none}a:hover{text-decoration:underline}ul,ol{margin-bottom:1.4em;padding-left:20px}li{margin-bottom:8px}code{background:var(--surface);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--purple)}.cta-box{background:rgba(176,102,255,.07);border:1px solid rgba(176,102,255,.2);border-radius:16px;padding:32px;margin:48px 0;text-align:center}.cta-box p:first-child{color:var(--white);font-size:1.1rem;font-weight:600;margin-bottom:8px}.cta-box p:last-of-type{color:var(--muted);font-size:.92rem;margin-bottom:20px}.cta-btn{display:inline-block;background:linear-gradient(135deg,var(--purple),var(--purple-dark));color:var(--white);padding:13px 34px;border-radius:8px;font-weight:600;font-size:.95rem;text-decoration:none;box-shadow:0 0 20px rgba(176,102,255,.25)}.cta-btn:hover{opacity:.9;text-decoration:none}.faq-item{border-bottom:1px solid var(--border);padding-bottom:20px;margin-bottom:20px}.faq-item:last-child{border-bottom:none}.faq-item h3{margin-top:0}.site-footer{border-top:1px solid var(--border);padding:32px 24px;text-align:center;color:var(--muted);font-size:.85rem}@media(max-width:600px){body{font-size:16px}.header-nav .hide-mob{display:none}}</style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"How do I search for files by content on Windows?","acceptedAnswer":{"@type":"Answer","text":"In File Explorer, go to the folder you want to search, click the search box, then go to Search > Advanced Options and enable 'File Contents'. This enables keyword search inside documents. For semantic search that understands meaning (not just keywords), use AI tools like Filect."}},
-    {"@type":"Question","name":"Can Mac Spotlight search inside files?","acceptedAnswer":{"@type":"Answer","text":"Yes, Spotlight searches inside many document types by default, including PDFs, Word docs, and Pages files. However, it only matches exact keywords. Searching for 'rental agreement' won't find a file that says 'lease contract' because Spotlight doesn't understand that they mean the same thing."}},
-    {"@type":"Question","name":"What is the difference between keyword search and semantic search?","acceptedAnswer":{"@type":"Answer","text":"Keyword search matches exact words. If the file contains 'budget' and you search for 'budget', it matches. Semantic search understands meaning. If the file discusses 'quarterly financial allocation' and you search for 'budget', semantic search understands the connection. AI-powered tools like Filect use semantic search."}}
-  ]}
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I search the contents of files in File Explorer?", "acceptedAnswer": {"@type": "Answer", "text": "Open the folder in File Explorer, click the search box and type content: followed by the word, for example content:invoice. Put a phrase in quotes to match it exactly. If the folder is not indexed, run the search, then choose Search options, Advanced options, File contents so File Explorer reads inside the files."}}, {"@type": "Question", "name": "Can File Explorer search within documents?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In indexed folders, Windows indexes the text inside files, so File Explorer finds words inside documents such as .txt, .docx and many PDFs. For folders that are not indexed, turn on File contents under Search options, Advanced options, or add the folder to the index in Settings, Privacy & security, Search."}}, {"@type": "Question", "name": "How do I search all .txt files or search by file type?", "acceptedAnswer": {"@type": "Answer", "text": "In File Explorer, search from This PC or a folder and type *.txt or ext:.txt to list every text file. Swap in .pdf, .docx or another extension for other types. Add a word to search only those files, for example ext:.txt content:invoice. On a Mac, add a Kind row in Finder search or type kind:pdf."}}, {"@type": "Question", "name": "How do I search for an exact match in File Explorer?", "acceptedAnswer": {"@type": "Answer", "text": "Put the phrase in quotes, for example \"termination clause\", or combine it with content: to match it inside files: content:\"termination clause\". Use NOT and OR in capitals to exclude or combine words, and filename: to match names only."}}, {"@type": "Question", "name": "How do I search files in a folder for specific text on a MacBook?", "acceptedAnswer": {"@type": "Answer", "text": "Open the folder in Finder, type the text in the search field and press Return, then click the folder's name next to Search: instead of This Mac. To match only text inside files, click the Add button, choose Contents from the pop-up menu and enter the text."}}, {"@type": "Question", "name": "Why can't Windows find text inside my files?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the folder is not indexed, or its file type is indexed for properties only. Add the folder in Indexing Options and set the file type to Index Properties and File Contents. Scanned PDFs have no text to search until OCR is run, and files stored only in the cloud may need to be downloaded first."}}, {"@type": "Question", "name": "What is the best file content search tool?", "acceptedAnswer": {"@type": "Answer", "text": "For exact words on Windows, Agent Ransack is free and fast to set up. DocFetcher is a free indexed option on Windows, Mac and Linux, and HoudahSpot is a strong paid choice on Mac. When you remember what a file is about but not the exact words, Filect searches by meaning on Windows and Mac."}}, {"@type": "Question", "name": "How do I search a document for a word?", "acceptedAnswer": {"@type": "Answer", "text": "Open the document and use the app's Find command: Ctrl and F on Windows, or Command and F on a Mac, then type the word. To find which of many files contains a word, search the folder instead, with content: in File Explorer or the Contents option in Finder."}}]}
   </script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "How to Search Files by Content on Windows and Mac", "description": "Search for files by what's inside them, not just the filename. Covers built-in content search, third-party tools, and AI semantic search on Windows and Mac.", "datePublished": "2026-05-07", "dateModified": "2026-05-07", "author": {"@type": "Organization", "name": "Filect", "url": "https://filect.io"}, "publisher": {"@type": "Organization", "name": "Filect", "logo": {"@type": "ImageObject", "url": "https://filect.io/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://filect.io/blog/search-files-by-content/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://filect.io/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://filect.io/blog"}, {"@type": "ListItem", "position": 3, "name": "How to Search Files by Content on Windows and Mac", "item": "https://filect.io/blog/search-files-by-content/"}]}]}
+  {"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "How to Search File Contents on Windows and Mac: 8 Ways", "description": "Search inside files, not just names: exact steps for File Explorer's content: search and indexing, Finder and Spotlight, command line options and tools.", "datePublished": "2026-05-07", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "Filect", "url": "https://filect.io"}, "publisher": {"@type": "Organization", "name": "Filect", "logo": {"@type": "ImageObject", "url": "https://filect.io/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://filect.io/blog/search-files-by-content/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://filect.io/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://filect.io/blog"}, {"@type": "ListItem", "position": 3, "name": "How to Search File Contents on Windows and Mac", "item": "https://filect.io/blog/search-files-by-content/"}]}]}
   </script>
 </head>
 <body>
@@ -36,94 +32,199 @@
   <main><article class="article-wrap">
     <a class="back-link" href="/blog">← Back to Articles</a>
     <div class="category-badge">Guides</div>
-    <h1>How to Search Files by Content on Windows and Mac</h1>
-    <div class="meta"><span>May 7, 2026</span><span>·</span><span>7 min read</span></div>
+    <h1>How to Search File Contents on Windows and Mac: 8 Ways</h1>
+    <div class="meta"><span>By the Filect Team</span><span>·</span><span>Updated December 7, 2026</span><span>·</span><span>15 min read</span></div>
 
     <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px 28px;margin-bottom:48px;">
       <p style="color:var(--white);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px;">Quick answer</p>
-      <p style="margin-bottom:0;">Yes, you can search the text inside files on both Windows and Mac. On Windows, turn on "Index Properties and File Contents" in Indexing Options, then search in File Explorer. On Mac, Spotlight and Finder already do this. The big limit is that all of these match exact words only, so an AI tool like Filect is the way to search by meaning and read scanned pages.</p>
+      <p style="margin-bottom:0;">Yes, File Explorer can search within documents. On Windows, open the folder in File Explorer and type <code>content:</code> followed by your word, or put a phrase in quotes: <code>content:"notice period"</code>. If nothing shows up, the folder is not indexed for contents: choose <strong>Search options &gt; Advanced options &gt; File contents</strong>, or add the folder to the index. On a Mac, Spotlight and Finder already read inside most documents: search in Finder and pick <strong>Contents</strong> from the criteria menu to ignore file names. Both only match exact words, so when you remember the idea but not the wording, use a tool that searches by meaning.</p>
     </div>
 
-    <p>You need to find a document. You don't remember the filename. But you remember it mentioned "termination clause" or "quarterly targets" or "vendor payment schedule." If you could search the actual text inside your files, you'd find it in seconds.</p>
-    <p>Good news: content search exists on both Windows and Mac. Bad news: it's limited, inconsistent, and often disabled by default. This guide shows you how to enable it, where it falls short, and what tools fill the gap.</p>
+    <p>You need a document. You do not remember what it was called, but you remember it mentioned "termination clause" or "quarterly targets" or the name of a client. Searching the text inside your files finds it in seconds, and both Windows and macOS can do it without installing anything. The catch is that the built in options are half hidden, depend on an index you never set up, and match only exact words.</p>
+    <p>This guide covers eight ways to search file contents, built in methods first, with steps checked against Microsoft's and Apple's own documentation in December 2026. It also covers searching by file type (like all .txt files), exact phrase matching, and why content search sometimes misses a file you know is there.</p>
 
-    <h2>Content Search on Windows</h2>
-    <h3>Enable it in File Explorer</h3>
-    <p>By default, Windows Search only looks at filenames and metadata. To search inside files:</p>
+    <h2>The 8 ways at a glance</h2>
     <ol>
-      <li>Open File Explorer and navigate to the folder you want to search</li>
-      <li>Click the search box, then go to <strong>Search > Options > Change indexed locations</strong></li>
-      <li>In <strong>Advanced Options > File Types</strong>, select "Index Properties and File Contents" for the file types you care about (.pdf, .docx, .xlsx, .txt)</li>
-      <li>Wait for the index to rebuild (this can take hours on large drives)</li>
+      <li><a href="#explorer-content">File Explorer with <code>content:</code></a> (Windows, built in): the quickest way to search text inside files in indexed folders.</li>
+      <li><a href="#explorer-non-indexed">File Explorer's "File contents" option</a> (Windows, built in): for folders that are not indexed. Slow but thorough.</li>
+      <li><a href="#windows-index">Indexing the folder and file types</a> (Windows, built in): the permanent fix so content search is fast everywhere you need it.</li>
+      <li><a href="#windows-command-line">findstr and PowerShell</a> (Windows, built in): exact matches in plain text files, code and logs.</li>
+      <li><a href="#spotlight">Spotlight</a> (Mac, built in): type a phrase from inside the document.</li>
+      <li><a href="#finder">Finder with the Contents criterion</a> (Mac, built in): search a specific folder for specific text.</li>
+      <li><a href="#mac-terminal">mdfind and grep</a> (Mac, built in): content search from Terminal.</li>
+      <li><a href="#tools">A dedicated content search tool</a> (Windows and Mac): when you need more formats, speed or search by meaning.</li>
     </ol>
-    <p>Once enabled, typing a word in the File Explorer search box will match files containing that word in their text. The catch: it's exact keyword matching only. The word must appear exactly as you type it.</p>
 
-    <h3>Using grep (for developers)</h3>
-    <p>If you're comfortable with the command line, <code>findstr</code> on Windows or <code>grep</code> (via Git Bash or WSL) can search file contents directly:</p>
+    <h2>How to search file contents on Windows</h2>
+    <p>Windows Search keeps an index. By default it records the properties of your files, including names and full paths, and for files with text it also indexes the contents so you can search for words inside them. In Classic mode the index covers your Documents, Pictures and Music folders and the desktop; Enhanced mode covers your whole PC. Content search is fast inside indexed locations and slow or missing outside them, which explains most "File Explorer can't find text in my files" problems.</p>
+
+    <h3 id="explorer-content">Method 1: Search contents in File Explorer with content:</h3>
+    <ol>
+      <li>Open File Explorer and go to the folder you want to search. Searching from <strong>This PC</strong> covers every drive but is slower.</li>
+      <li>Click the search box at the top right.</li>
+      <li>Type <code>content:</code> followed by a word, for example <code>content:invoice</code>. The prefix tells File Explorer to match text inside files rather than file names.</li>
+      <li>For an exact phrase, put it in quotes: <code>content:"termination clause"</code>.</li>
+      <li>Press Enter and wait for the green progress bar to finish.</li>
+    </ol>
+    <p>You can also type a word without the prefix. File Explorer then matches names, properties and contents together, which gives more results but makes it harder to see which files actually contain the word.</p>
+
+    <h3 id="explorer-non-indexed">Method 2: Turn on "File contents" for folders that are not indexed</h3>
+    <p>If the folder is outside the index (a second drive, a project folder, a download location), File Explorer matches file names only. To make it read inside files for this search:</p>
+    <ol>
+      <li>Run a search in the folder as in Method 1.</li>
+      <li>In Windows 11, select <strong>Search options</strong> in the toolbar, then <strong>Advanced options &gt; File contents</strong>. In Windows 10, open the <strong>Search</strong> tab in the ribbon, then <strong>Advanced options &gt; File contents</strong>.</li>
+    </ol>
+    <p>To make it the default, open Folder Options (in Windows 11, select <strong>See more</strong>, the three dots, then <strong>Options</strong>; in Windows 10, <strong>View &gt; Options</strong>), go to the <strong>Search</strong> tab and, under "When searching non-indexed locations", tick <strong>Always search file names and contents</strong>. Windows warns this can take several minutes, because it reads every file at search time. If you search the same folder often, Method 3 is the better fix.</p>
+
+    <h3 id="windows-index">Method 3: Index the folder and its file types (the permanent fix)</h3>
+    <p>These are Microsoft's steps for Windows 11. On some versions the Settings page is called <strong>Searching Windows</strong> instead of <strong>Search</strong>.</p>
+    <ol>
+      <li>Open <strong>Settings &gt; Privacy &amp; security &gt; Search</strong>.</li>
+      <li>Under <strong>Find my files</strong>, choose <strong>Enhanced</strong> to index your whole PC, or stay on <strong>Classic</strong> and select <strong>Customize search locations</strong> (<strong>Advanced indexing options</strong> on some versions) to add only the folders you need. In the Indexing Options window, select <strong>Modify</strong> and tick the folders.</li>
+      <li>Back in Indexing Options, select <strong>Advanced</strong>, then the <strong>File Types</strong> tab.</li>
+      <li>Select a file type, such as .pdf, .docx or .txt, and under "How should this file be indexed?" choose <strong>Index Properties and File Contents</strong>. Repeat for each type you care about.</li>
+      <li>Select <strong>OK</strong>, then <strong>Close</strong>.</li>
+    </ol>
+    <p>Microsoft says the first indexing run can take up to a couple of hours, after which Windows only reindexes files that change. Leave the PC on and plugged in, then search again with <code>content:</code>.</p>
+
+    <h3>How to search by file type in File Explorer (all .txt files, all PDFs)</h3>
+    <p>To list every file of one type, search from This PC or a folder and type any of these:</p>
     <ul>
-      <li><code>findstr /s /i "termination clause" *.pdf</code> searches all PDFs in the current directory tree</li>
-      <li><code>grep -r "quarterly targets" ~/Documents/</code> in WSL/Git Bash searches all files recursively</li>
+      <li><code>*.txt</code> or <code>ext:.txt</code> finds every .txt file. Swap in .pdf, .docx or .xlsx for other types.</li>
+      <li><code>kind:document</code>, <code>kind:picture</code>, <code>kind:music</code> or <code>kind:video</code> finds a whole category.</li>
+      <li><code>ext:.txt content:invoice</code> searches only text files for a word. A space between terms means AND.</li>
     </ul>
-    <p>This is fast and reliable for plain text files but doesn't work well with binary formats like .pdf or .docx without additional tools.</p>
+    <p>If you would rather not type filters, run a search and pick one from <strong>Search options &gt; Kind</strong> in Windows 11 (the Search tab in Windows 10), and File Explorer adds it to the search box for you.</p>
 
-    <h2>Content Search on Mac</h2>
-    <h3>Spotlight</h3>
-    <p>Spotlight indexes the contents of most common document types automatically. Press <code>Cmd + Space</code> and type a phrase that appears inside the document. Spotlight will show matching files.</p>
-    <p>Spotlight's content search works better than Windows Search out of the box. It indexes PDFs, Word documents, Pages files, Keynote presentations, and plain text without additional configuration.</p>
-
-    <h3>Finder search</h3>
-    <p>For more control, use Finder search (<code>Cmd + F</code>). Change the first dropdown from "Name" to "Contents" and type your search term. This searches inside file contents only, filtering out filename matches.</p>
-
-    <h3>mdfind (command line)</h3>
-    <p>Mac's command-line Spotlight interface is powerful: <code>mdfind "quarterly budget"</code> searches all indexed content. Add <code>-onlyin ~/Documents</code> to limit the search to a specific folder.</p>
-
-    <h2>Why Built-in Content Search Falls Short</h2>
-    <p>Both Windows and Mac content search share the same fundamental limitation: <strong>keyword matching</strong>. They search for exact words, not meaning.</p>
-    <p>Practical examples of what breaks:</p>
+    <h3>How to search for an exact match in File Explorer</h3>
     <ul>
-      <li>You search for "lease agreement" but the file says "rental contract." No match.</li>
-      <li>You search for "budget" but the file uses "financial allocation." No match.</li>
-      <li>You search for "John's proposal" but the file says "proposal by J. Smith." No match.</li>
-      <li>You search inside a scanned PDF, but since it's an image (not selectable text), the search engine can't read it at all.</li>
+      <li><code>"social security"</code> in quotes matches the exact phrase.</li>
+      <li><code>contract NOT draft</code> finds items with "contract" but not "draft". <code>invoice OR receipt</code> finds either. Microsoft notes NOT and OR must be in capitals.</li>
+      <li><code>datemodified:last week</code> and <code>size:&gt;10MB</code> narrow by date or size, or pick them from <strong>Search options</strong>.</li>
+      <li><code>filename:report</code> matches file names only, the opposite of <code>content:</code>.</li>
     </ul>
-    <p>These aren't edge cases. They're the normal way people think about their files. You remember concepts, not exact words. Traditional content search can't bridge that gap. For a deeper technical analysis, see our article on <a href="/blog/why-traditional-file-search-is-broken/">why file search is broken</a>.</p>
+
+    <h3>On a Copilot+ PC: search by meaning</h3>
+    <p>Copilot+ PCs add semantic indexing on top of the normal index, so a search for "pasta" can return a lasagna recipe even though the word never appears. Microsoft says it covers documents such as .txt, .pdf and .docx and images such as .jpg, .png and .gif, works for files saved locally in indexed locations, and keeps the index on your PC. It is on by default on those machines. Our article on <a href="/blog/windows-11-ai-file-search/">Windows 11 AI file search</a> covers what it does well and where it falls short.</p>
+
+    <h3 id="windows-command-line">Method 4: findstr and PowerShell (plain text files)</h3>
+    <p>For text files, code, CSVs and logs, the command line gives exact, repeatable results. Open Command Prompt in the folder and run:</p>
+    <ul>
+      <li><code>findstr /s /i /m /c:"termination clause" *.txt</code> lists every .txt file in this folder and its subfolders that contains the phrase, ignoring case. <strong>/s</strong> includes subfolders, <strong>/i</strong> ignores case, <strong>/m</strong> prints only file names, and <strong>/c:</strong> treats the phrase literally. Without /c:, findstr treats the space as OR and finds "termination" or "clause".</li>
+    </ul>
+    <p>In PowerShell, <code>Select-String</code> does the same job with more control:</p>
+    <ul>
+      <li><code>Get-ChildItem -Recurse -Filter *.txt | Select-String -Pattern "termination clause" -SimpleMatch -List</code> searches every .txt file below the current folder. <strong>-SimpleMatch</strong> treats the text literally instead of as a regular expression, and <strong>-List</strong> returns the first match per file, the quickest way to get a list of matching files. It ignores case unless you add <strong>-CaseSensitive</strong>.</li>
+    </ul>
+    <p><strong>Watch out for:</strong> both read raw bytes, so they work on plain text but not on PDFs or Word files. A .docx file is compressed, so the words you are looking for are not stored as plain text inside it. Use File Explorer or a tool for those.</p>
+
+    <h2>How to search file contents on a Mac</h2>
+    <p>macOS indexes the text inside most document types automatically through Spotlight, so content search works out of the box. Finder search, Spotlight and the <code>mdfind</code> command all use that same index.</p>
+
+    <h3 id="spotlight">Method 5: Spotlight</h3>
+    <ol>
+      <li>Press Command and Space bar to open Spotlight.</li>
+      <li>Type a distinctive phrase you remember from inside the document. Results update as you type, with the best match first.</li>
+      <li>Press Space bar on a result to preview it without opening, or hold Command to see where the file is in Finder.</li>
+    </ol>
+    <p>Spotlight is the fastest way to find one document. For a list of every match, or to search one folder, use Finder.</p>
+
+    <h3 id="finder">Method 6: Search a folder for specific text in Finder</h3>
+    <p>This answers the common MacBook question: how do I search the files in a folder for a specific piece of text?</p>
+    <ol>
+      <li>Open the folder in Finder.</li>
+      <li>Type your word or phrase in the search field at the top right of the window and press Return.</li>
+      <li>In the bar under the toolbar, click the folder's name next to <strong>Search:</strong>. By default Finder searches <strong>This Mac</strong>. To make the current folder the default, open Finder Settings, choose <strong>Advanced</strong> and change "When performing a search" to <strong>Search the Current Folder</strong>.</li>
+      <li>To ignore file names and match only text inside files, click the <strong>Add (+)</strong> button below the search field, open the pop-up menu on the left and choose <strong>Contents</strong>, then enter the text.</li>
+      <li>To limit the file type, add another row and choose <strong>Kind</strong>, then Document, PDF, Image and so on.</li>
+    </ol>
+    <p>You can also type keywords straight into the search field. Apple's examples include <code>trip kind:document</code> to search for "trip" in documents only, <code>kind:pdf</code>, <code>author:</code> and <code>tag:</code>, plus AND, OR and NOT, or a minus sign to exclude a word: <code>trip -france</code>.</p>
+
+    <h3 id="mac-terminal">Method 7: mdfind and grep in Terminal</h3>
+    <ul>
+      <li><code>mdfind "quarterly budget"</code> searches the Spotlight index from the command line, so it reads inside PDFs and Word files like Spotlight does. Add <code>-onlyin ~/Documents</code> to limit it to one folder.</li>
+      <li><code>grep -ril "quarterly budget" ~/Documents</code> reads every file in the folder and its subfolders and lists the ones containing the phrase, ignoring case. Like findstr, it works on plain text only.</li>
+      <li><code>find ~/Documents -name "*.txt" -exec grep -il "quarterly budget" {} +</code> searches only .txt files.</li>
+    </ul>
 
     <div class="cta-box">
-      <p>Search by what files mean, not just what they say.</p>
-      <p>Filect reads your documents and understands the concepts inside them. "Lease agreement" finds files that say "rental contract" because the AI understands they mean the same thing.</p>
-      <a class="cta-btn" href="/#download">Download Filect Free →</a>
+      <p>Remember the idea but not the words?</p>
+      <p>Filect finds files by what they mean. Search for "lease" and it finds the file that says "rental agreement". Type it or say it, on Windows and Mac.</p>
+      <a class="cta-btn" href="/#download">Try Filect free for 10 days →</a>
     </div>
 
-    <h2>AI-Powered Content Search</h2>
-    <p>AI search tools solve the keyword problem by converting file contents into semantic representations. Instead of matching exact words, they match meaning.</p>
-    <p>Here's what that enables:</p>
+    <h2 id="tools">Method 8: Use a file content search tool</h2>
+    <p>Third party tools are worth it when you need formats the built in search will not read, results across many drives, or a faster way to see where in a file the match is:</p>
     <ul>
-      <li><strong>Synonym matching:</strong> "Budget" finds files about "financial plan," "cost estimate," and "spending forecast"</li>
-      <li><strong>Concept matching:</strong> "The file about employee benefits" finds HR policy documents that discuss health insurance, PTO, and 401k matching</li>
-      <li><strong>Cross-format search:</strong> One query searches PDFs, Word docs, spreadsheets, and presentations simultaneously</li>
-      <li><strong>Scanned document search:</strong> AI tools with OCR can read scanned PDFs and images with text, making them searchable</li>
+      <li><strong>Agent Ransack</strong> (Windows, free for personal and commercial use) searches the text inside files and shows the matching text highlighted, with AND, OR, NOT and regular expressions. Its paid Pro mode, FileLocator Pro, advertises hundreds of formats including PDFs and ZIP archives.</li>
+      <li><strong>DocFetcher</strong> (Windows, Mac and Linux, free and open source) indexes folders you pick and reads Office files, PDFs, EPUB, Outlook PST files and archives. Its developer now calls the free edition legacy software.</li>
+      <li><strong>Everything</strong> (Windows, free) is the fastest name search, and its <code>content:</code> function can read inside files too, though voidtools warns it is slow because content is not indexed. Combine it with a folder or extension filter.</li>
+      <li><strong>AnyTXT Searcher</strong> (free download) is a full text search tool that also reads images and scanned PDFs through OCR.</li>
+      <li><strong>HoudahSpot</strong> (Mac, paid) builds precise searches on top of Spotlight, including exact phrases inside text.</li>
     </ul>
-    <p>For more details on how AI handles different file formats, see our <a href="/blog/how-to-search-inside-pdf-files/">guide to searching inside PDFs</a>. For tool recommendations, check our <a href="/blog/best-ai-file-management-tools/">AI file management tools comparison</a>.</p>
+    <p>Our full comparison of the <a href="/blog/best-file-search-software/">best file search software</a> covers prices, platforms and the catch with each.</p>
 
-    <h2 id="bottom-line">The Bottom Line</h2>
-      <p>The built-in tools are genuinely useful, and you should not skip them. Spotlight on Mac reads inside most documents with zero setup, the Windows index handles plain keyword lookups once you switch it on, and grep is fast and dependable for plain text. If you remember the exact word that appears in a file, these get the job done for free. The trouble starts when you remember the idea but not the wording, or when the file is a scanned image with no selectable text. That is where Filect fits: it reads your documents (scans and screenshots included, thanks to OCR), understands that "lease agreement" and "rental contract" mean the same thing, and searches every format at once, all while keeping your files on your own machine. For finding a document by what it actually says rather than the exact words you typed, we think it is the best option.</p>
+    <h2>Why content search misses files (and how to fix it)</h2>
+    <ul>
+      <li><strong>The folder is not indexed.</strong> On Windows, add it under Indexing Options (Method 3) or turn on File contents for that search (Method 2). On Mac, check that the folder is not on Spotlight's privacy list.</li>
+      <li><strong>The file type is indexed for properties only.</strong> In Indexing Options, Advanced, File Types, set it to Index Properties and File Contents.</li>
+      <li><strong>The index is out of date or damaged.</strong> On a Mac, Apple's fix is to open System Settings, Spotlight, then Search Privacy, add the folder or disk, wait a few seconds and remove it again so Spotlight reindexes it. On Windows, our guide to <a href="/blog/windows-search-not-working/">Windows Search not working</a> covers rebuilding the index.</li>
+      <li><strong>It is a scanned PDF or a photo of a page.</strong> A scan is a picture of text. Unless the scanner added a text layer, keyword search has nothing to read. You need OCR first, or a tool that reads images. See our guide to <a href="/blog/how-to-search-inside-pdf-files/">searching inside PDF files</a>.</li>
+      <li><strong>The file lives only in the cloud.</strong> Files that show in OneDrive or iCloud Drive but are not downloaded may not be searchable by content. Make them available offline, then search again.</li>
+      <li><strong>The words are different.</strong> You search for "lease", the file says "rental agreement". Keyword search cannot bridge that, which is the problem search by meaning solves.</li>
+    </ul>
+    <p>For more on Mac specific failures, see <a href="/blog/spotlight-not-finding-files/">Spotlight not finding files</a>.</p>
+
+    <h2>Keyword search vs search by meaning</h2>
+    <p>Every built in method above, and most tools, use keyword search: they find files that contain the exact characters you typed. That works when you remember the wording. It breaks in all the ordinary ways people remember documents:</p>
+    <ul>
+      <li>You search for "lease agreement" but the file says "rental contract."</li>
+      <li>You search for "budget" but the file talks about "projected spending."</li>
+      <li>You search for "John's proposal" but the file says "proposal by J. Smith."</li>
+      <li>You remember "the quote for the kitchen" but not a single word that appears in it.</li>
+    </ul>
+    <p>Semantic search, the kind AI tools use, matches meaning instead of characters. "Budget" finds a spending forecast, "the file about employee benefits" finds an HR policy that talks about health insurance and paid time off, and one search covers PDFs, Word files, spreadsheets and presentations at once. For a deeper look at why the old approach struggles, see <a href="/blog/why-traditional-file-search-is-broken/">why file search is broken</a>.</p>
+
+    <h3>Filect: search your files by describing them</h3>
+    <p>We make Filect, so weigh this section accordingly. Filect is a voice first AI assistant for Windows and Mac, and finding files is one of its main jobs. It reads what is inside your documents, including scans and screenshots, and finds a file when you describe it: "the invoice from the electrician" or "the lease that mentions a notice period". You can type the description, or hold a key and just say it.</p>
+    <p>Because it is an assistant rather than a search box, it can also act on files: "sort my Downloads by type" tidies a folder, and with your own Claude or ChatGPT plan connected, AI agents can take the next step, such as attaching the file to an email draft, with "Ask first" mode approving every action. File search and voice search work without that plan. There is a 10 day free trial, and plans are on the <a href="/pricing.html">pricing page</a>.</p>
+    <p><strong>Watch out for:</strong> Filect is paid, and it is not an offline tool. It analyzes file contents with an AI service (OpenAI's API) to understand them. If you need everything to stay on your machine, stick with Windows Search, Spotlight or DocFetcher, which keep their indexes local. If you are trying to find something whose name you forgot, our guide to <a href="/blog/find-file-without-knowing-name/">finding a file without knowing the name</a> goes further.</p>
+
+    <h2>How to search inside a document you already have open</h2>
+    <p>If you are looking for a word inside one document rather than across many files, use the app's own Find command:</p>
+    <ul>
+      <li><strong>Windows:</strong> press Ctrl and F in Word, Notepad, Edge, Chrome, Adobe Acrobat Reader and most other apps, then type the word. Ctrl and H opens Find and Replace in Word and Notepad.</li>
+      <li><strong>Mac:</strong> press Command and F in Pages, Preview, Safari, TextEdit, Word and most other apps.</li>
+    </ul>
+    <p>The match is highlighted in the document, and most apps let you jump between matches with Enter or the arrow buttons next to the search box.</p>
+
+    <h2 id="bottom-line">The bottom line</h2>
+    <p>The built in tools are good, and you should start with them. On Windows, open the folder and search with <code>content:</code>, and if the folder is not indexed, add it once so every future search is instant. On a Mac, Spotlight and Finder's Contents criterion already read inside most documents. For plain text and code, findstr, Select-String and grep give exact answers. When you remember the idea but not the words, or the file is a scan, switch to a tool that searches by meaning. That is where Filect fits, on both Windows and Mac.</p>
 
     <div class="cta-box">
-      <p>Content search that actually understands content.</p>
-      <p>10-day free trial. Windows and Mac.</p>
+      <p>Content search that understands what your files say.</p>
+      <p>Describe the file, typed or spoken. 10 day free trial on Windows and Mac.</p>
       <a class="cta-btn" href="/pricing.html">See Pricing →</a>
     </div>
 
     <h2>FAQ</h2>
-    <div class="faq-item"><h3>How do I search for files by content on Windows?</h3><p>Enable "Index Properties and File Contents" in Indexing Options for the file types you need. Then search in File Explorer. For semantic search that understands meaning, use <a href="/#download">Filect</a>.</p></div>
-    <div class="faq-item"><h3>Can Mac Spotlight search inside files?</h3><p>Yes, Spotlight searches inside most document types by default. However, it only matches exact keywords, not meaning. "Rental agreement" won't find "lease contract."</p></div>
-    <div class="faq-item"><h3>What is the difference between keyword search and semantic search?</h3><p>Keyword search matches exact words. Semantic search (used by AI tools) understands meaning. "Budget" matches "quarterly financial allocation" because the AI understands the conceptual connection.</p></div>
+    <div class="faq-item"><h3>How do I search the contents of files in File Explorer?</h3><p>Open the folder in File Explorer, click the search box and type content: followed by the word, for example content:invoice. Put a phrase in quotes to match it exactly. If the folder is not indexed, run the search, then choose Search options, Advanced options, File contents so File Explorer reads inside the files.</p></div>
+    <div class="faq-item"><h3>Can File Explorer search within documents?</h3><p>Yes. In indexed folders, Windows indexes the text inside files, so File Explorer finds words inside documents such as .txt, .docx and many PDFs. For folders that are not indexed, turn on File contents under Search options, Advanced options, or add the folder to the index in Settings, Privacy &amp; security, Search.</p></div>
+    <div class="faq-item"><h3>How do I search all .txt files or search by file type?</h3><p>In File Explorer, search from This PC or a folder and type *.txt or ext:.txt to list every text file. Swap in .pdf, .docx or another extension for other types. Add a word to search only those files, for example ext:.txt content:invoice. On a Mac, add a Kind row in Finder search or type kind:pdf.</p></div>
+    <div class="faq-item"><h3>How do I search for an exact match in File Explorer?</h3><p>Put the phrase in quotes, for example "termination clause", or combine it with content: to match it inside files: content:"termination clause". Use NOT and OR in capitals to exclude or combine words, and filename: to match names only.</p></div>
+    <div class="faq-item"><h3>How do I search files in a folder for specific text on a MacBook?</h3><p>Open the folder in Finder, type the text in the search field and press Return, then click the folder's name next to Search: instead of This Mac. To match only text inside files, click the Add button, choose Contents from the pop-up menu and enter the text.</p></div>
+    <div class="faq-item"><h3>Why can't Windows find text inside my files?</h3><p>Usually the folder is not indexed, or its file type is indexed for properties only. Add the folder in Indexing Options and set the file type to Index Properties and File Contents. Scanned PDFs have no text to search until OCR is run, and files stored only in the cloud may need to be downloaded first.</p></div>
+    <div class="faq-item"><h3>What is the best file content search tool?</h3><p>For exact words on Windows, Agent Ransack is free and fast to set up. DocFetcher is a free indexed option on Windows, Mac and Linux, and HoudahSpot is a strong paid choice on Mac. When you remember what a file is about but not the exact words, Filect searches by meaning on Windows and Mac.</p></div>
+    <div class="faq-item"><h3>How do I search a document for a word?</h3><p>Open the document and use the app's Find command: Ctrl and F on Windows, or Command and F on a Mac, then type the word. To find which of many files contains a word, search the folder instead, with content: in File Explorer or the Contents option in Finder.</p></div>
     <div style="margin:56px 0 0;padding-top:24px;border-top:1px solid rgba(255,255,255,0.07);">
       <h2 style="margin-top:0;">Related articles</h2>
       <ul>
+        <li><a href="/blog/how-to-find-old-files-on-computer/">How to Find Old Files on Your Computer: 8 Ways (PC &amp; Mac)</a></li>
+        <li><a href="/blog/best-file-search-software/">Best File Search Software: 10 Free and Paid Search Engines</a></li>
+        <li><a href="/blog/how-to-search-inside-pdf-files/">How to Search Inside PDF Files on Your Computer</a></li>
+        <li><a href="/blog/windows-search-not-working/">Windows Search Not Working? Here's Why (And the Fix)</a></li>
         <li><a href="/blog/spotlight-alternative-mac/">Best Spotlight Alternative for Mac</a></li>
-        <li><a href="/blog/why-traditional-file-search-is-broken/">Why File Search on Windows & Mac Is Broken</a></li>
-        <li><a href="/blog/windows-search-alternative/">Best Windows Search Alternative</a></li>
+        <li><a href="/blog/why-traditional-file-search-is-broken/">Why File Search on Windows and Mac Is Broken</a></li>
         <li><a href="/blog/deal-document-search/">Fast Document Search for Deals: Find Any Clause in Seconds</a></li>
       </ul>
     </div>
