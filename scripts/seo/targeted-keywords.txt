@@ -40,3 +40,4 @@ wispr flow alternative
 dragon naturallyspeaking alternative
 dictation software for mac
 ai-powered file search assistant
+codex voice mode
