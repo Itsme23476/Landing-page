@@ -42,3 +42,4 @@ dictation software for mac
 ai-powered file search assistant
 codex voice mode
 how to change siri to jarvis on mac
+dictation software for windows 11
