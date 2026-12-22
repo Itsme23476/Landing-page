@@ -47,3 +47,4 @@ jarvis skills
 how to talk to claude
 voice control macbook pro
 voice control windows 10
+siri like assistant
